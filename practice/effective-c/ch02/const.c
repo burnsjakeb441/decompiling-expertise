@@ -5,7 +5,6 @@ const int maximum = 6;
 int a, b;
 const int *p = &a; // p is a pointer to a const int: can't write *p, can change p.
 int *const q = &a; // q is a const pointer to an int: can't change q, can write *q
-extern int c; // extern test -declaration, tells compiler "an int named c exists somewhere", but doesn't create storage for it
 
 int main () {
     // part 1:
@@ -37,10 +36,6 @@ int main () {
     printf("a: %d\n", a);
     
     // Distinction: int *const q makes the variable q itself immutable (stored address), while const int *p makes the dereferenced expression *p immutable
-
-    //part 4:
-
-    //test at end, c = 6;
 
 return EXIT_SUCCESS;
 }
